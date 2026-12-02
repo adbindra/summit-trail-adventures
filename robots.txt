@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adbindra.github.io/summit-trail-adventures/sitemap.xml
